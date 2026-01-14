@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px; padding: 0px;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 3px solid black;
+            margin-right: 5px;    
+        }
+        #heading{text-align: center;}
+        #container{
+            height: 600px;
+            width: 600px;
+            padding: 10px;
+            margin: 20px;
+            border: 3px solid black;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            align-content: center;
+            align-content: end;
+            align-content: start;
+            background-color: lavender;
+        }
+        #box1{background-color: aquamarine;}
+        #box2{background-color: brown;}
+        #box3{background-color: chartreuse;}
+        #box4{background-color: chocolate;}
+        #box5{background-color: aqua;}
+        #box6{background-color:cadetblue}
+        #box7{background-color: darkorange;}
+        #box8{background-color: yellowgreen;}
+    </style>
+</head>
+<body>
+    <h1 id="heading">flex container</h1>
+    <div id="container">
+       <div id="box1" class="box">flex items 1</div>
+       <div id="box2" class="box">flex items 2</div>
+       <div id="box3" class="box">flex items 3</div>
+       <div id="box4" class="box">flex items 4</div>
+       <div id="box5" class="box">flex items 5</div>   
+       <div id="box6" class="box">flex items 6</div>
+       <div id="box7" class="box">flex items 7</div>
+       <div id="box8" class="box">flex items 8</div>
+    </div>
+</body>
+</html>

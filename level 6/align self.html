@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px; padding: 0px;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 3px solid black;
+            margin-right: 5px;    
+        }
+        #heading{text-align: center;}
+        #container{
+            height: 400px;
+            width: 400px;
+            padding: 10px;
+            margin: 20px;
+            border: 3px solid black;
+            display: flex;
+            background-color: lavender;
+        }
+        #box1{
+            background-color: aquamarine;
+            align-self: flex-start;
+        }
+        #box2{
+            background-color: brown;
+            align-self: flex-end; 
+        }
+        #box3{
+            background-color: chartreuse;
+            align-self: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">flex container</h1>
+    <div id="container">
+       <div id="box1" class="box">flex items 1</div>
+       <div id="box2" class="box">flex items 2</div>
+       <div id="box3" class="box">flex items 3</div>
+    </div>
+</body>
+</html>
